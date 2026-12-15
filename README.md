@@ -116,3 +116,6 @@ The process is designed to be code-free:
 | **Infrastructure** | **AWS CDK** | Allows defining infrastructure in Python, enabling powerful abstractions and keeping the entire stack in one language. |
 | **Compute** | **SageMaker Jobs & AWS Lambda** | Uses managed, serverless compute tailored to the task: SageMaker for training and Lambda for lightweight optimization logic. |
 | **Security** | **IAM, KMS, Secrets Manager, VPC** | A defense-in-depth strategy with least-privilege roles, encryption everywhere, secure secret storage, and network isolation. |
+
+### **8 Reference for llmops
+[LLMOPS](https://www.abundanceai.com/insights/end-to-end-llmops-architecture/)
